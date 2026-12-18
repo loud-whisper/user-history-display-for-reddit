@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Reddit User Context",
+  "name": "User History Display for Reddit",
   "version": "1.0.2",
   "description": "Shows Reddit account age, karma, new-account highlights, mutual visited subreddits, and an active-subreddits hover breakdown locally in your browser.",
   "permissions": [
@@ -16,7 +16,7 @@
     "128": "icons/icon-128.png"
   },
   "action": {
-    "default_title": "Reddit User Context",
+    "default_title": "User History Display for Reddit",
     "default_popup": "popup.html",
     "default_icon": {
       "16": "icons/icon-16.png",

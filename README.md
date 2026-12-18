@@ -1,4 +1,4 @@
-# Reddit User Context
+# User History Display for Reddit
 
 Show Reddit account age, karma, new-account highlights, mutual visited subreddits, and an active-subreddits hover card right next to usernames on new Reddit (`www.reddit.com`).
 
@@ -27,7 +27,7 @@ You can install it either as a **browser extension** (recommended, includes a se
   3. Click **Load Temporary Add-on...** and select `extension/manifest.json`.
 
 ### Chrome, Edge, or Brave
-1. Run `python3 scripts/build.py` to generate `dist/reddit-user-context-chrome.zip` (or copy `extension/manifest.chrome.json` over `manifest.json` in a copy of `extension/`).
+1. Run `python3 scripts/build.py` to generate `dist/user-history-display-for-reddit-1.0.2-chrome.zip` (or copy `extension/manifest.chrome.json` over `manifest.json` in a copy of `extension/`).
 2. Open `chrome://extensions`, enable **Developer mode**, and click **Load unpacked** pointing at the Chrome folder.
 
 ## Option 2: Install as a Userscript

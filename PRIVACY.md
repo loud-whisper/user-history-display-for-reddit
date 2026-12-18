@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Reddit User Context** sends zero telemetry, analytics, or personal information to any developer or third-party server. All network requests go directly from your browser to `www.reddit.com` using your existing Reddit session.
+**User History Display for Reddit** sends zero telemetry, analytics, or personal information to any developer or third-party server. All network requests go directly from your browser to `www.reddit.com` using your existing Reddit session.
 
 The extension (`browser.storage.local`) and userscript (`localStorage`) save three things on your own device:
 

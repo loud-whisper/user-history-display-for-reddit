@@ -1,6 +1,6 @@
 // ==UserScript==
-// @name         Reddit Account Context Badge
-// @namespace    https://github.com/loud-whisper/reddit-user-context
+// @name         User History Display for Reddit
+// @namespace    https://github.com/loud-whisper/user-history-display-for-reddit
 // @version      0.1.6
 // @description  Shows Reddit account age, karma, new-account highlights, mutual visited subreddits count, and a hover breakdown of active subreddits on new Reddit.
 // @match        https://www.reddit.com/*

@@ -34,7 +34,7 @@ def build_zip(manifest_file: str, target_name: str):
     mf_path = EXT / manifest_file
     mf = json.loads(mf_path.read_text(encoding="utf-8"))
     version = mf["version"]
-    out_path = DIST / f"reddit-user-context-{version}-{target_name}.zip"
+    out_path = DIST / f"user-history-display-for-reddit-{version}-{target_name}.zip"
     with zipfile.ZipFile(out_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         zf.write(mf_path, arcname="manifest.json")
         for rel in RUNTIME_FILES:
