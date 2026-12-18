@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reddit User Context</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <div class="title-row">
+        <img src="icons/icon-48.png" alt="" class="logo" />
+        <div>
+          <h1>Reddit User Context</h1>
+          <p class="subtitle">Local-only account context for www.reddit.com</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="stats-grid" aria-label="Storage statistics">
+      <div class="stat-box">
+        <span class="stat-val" id="statUsers">...</span>
+        <span class="stat-label">Cached users</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-val" id="statSize">...</span>
+        <span class="stat-label">Cache used</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-val" id="statSubs">...</span>
+        <span class="stat-label">Visited subs</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Highlight thresholds</h2>
+      <label class="field">
+        <span>Red highlight under (days)</span>
+        <input type="number" id="newAccountRedDays" min="1" max="3650" step="1" />
+      </label>
+      <label class="field">
+        <span>Amber highlight under (days)</span>
+        <input type="number" id="newAccountAmberDays" min="1" max="3650" step="1" />
+      </label>
+    </section>
+
+    <section class="panel">
+      <h2>Display</h2>
+      <label class="toggle">
+        <input type="checkbox" id="showMutualSup" />
+        <span>Show mutual subreddits superscript</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="showKarma" />
+        <span>Show karma in inline badge</span>
+      </label>
+    </section>
+
+    <section class="panel">
+      <h2>Cache and pacing</h2>
+      <label class="field">
+        <span>Max cache size (MB)</span>
+        <input type="number" id="maxCacheMb" min="5" max="200" step="5" />
+      </label>
+      <label class="field">
+        <span>Refresh karma and subs after (days)</span>
+        <input type="number" id="refreshDays" min="1" max="90" step="1" />
+      </label>
+      <label class="field">
+        <span>Request pacing gap (ms)</span>
+        <input type="number" id="requestGapMs" min="250" max="5000" step="50" />
+      </label>
+    </section>
+
+    <section class="actions">
+      <button type="button" id="btnClearVisited" class="btn secondary">Clear visited subs</button>
+      <button type="button" id="btnClearCache" class="btn secondary">Clear user cache</button>
+      <button type="button" id="btnReset" class="btn ghost">Reset defaults</button>
+    </section>
+
+    <footer class="footer">
+      <span id="statusMsg" class="status">Context builds locally as you browse.</span>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

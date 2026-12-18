@@ -1,0 +1,72 @@
+# Reddit User Context
+
+Show Reddit account age, karma, new-account highlights, mutual visited subreddits, and an active-subreddits hover card right next to usernames on new Reddit (`www.reddit.com`).
+
+Everything runs locally in your browser. There is no external server, no tracking, and no API key required.
+
+You can install it either as a **browser extension** (recommended, includes a settings GUI and a 50 MB local cache) or as a **userscript** (for Greasemonkey, Tampermonkey, or Violentmonkey).
+
+## What it shows
+
+- **Inline badge next to each username:** account age and total karma (for example, `20h | 39` or `8y 10m | 223`).
+- **New-account color highlights:** red for accounts under 30 days (or suspended), amber for accounts under 90 days, neutral after that. Thresholds are customizable in the extension Options GUI.
+- **Mutual subreddits superscript:** tracks subreddits you visit locally and shows a superscript count next to commenters who also participate in those communities.
+- **Hover breakdown card:** hover over a username, superscript, or badge to view:
+  - Join date, account age, and post/comment karma split.
+  - **Mutual subreddits** (clickable links with activity counts).
+  - **Active subreddits** from the user's last 100 public posts and comments, with a clickable **`+N more`** toggle to expand the full list.
+  - **Local sightings `(seen)`** for users who turned on Reddit's "Curate your profile -> Hide All" setting: whenever you see them comment in a subreddit, that sighting is remembered locally.
+
+## Option 1: Install as a Browser Extension (Recommended)
+
+### Firefox (Desktop and Android)
+- **Firefox Add-ons (AMO):** *(link will be added once approved on AMO)*
+- **Manual / temporary test load:**
+  1. Download or clone this repository.
+  2. Open `about:debugging#/runtime/this-firefox` in Firefox.
+  3. Click **Load Temporary Add-on...** and select `extension/manifest.json`.
+
+### Chrome, Edge, or Brave
+1. Run `python3 scripts/build.py` to generate `dist/reddit-user-context-chrome.zip` (or copy `extension/manifest.chrome.json` over `manifest.json` in a copy of `extension/`).
+2. Open `chrome://extensions`, enable **Developer mode**, and click **Load unpacked** pointing at the Chrome folder.
+
+## Option 2: Install as a Userscript
+
+Works in **Greasemonkey 4**, **Tampermonkey**, and **Violentmonkey** on desktop Firefox/Chrome (and mobile browsers that support userscript managers).
+
+1. Install Greasemonkey, Tampermonkey, or Violentmonkey.
+2. Open the raw userscript file in this repo:
+   `userscript/reddit-user-context.user.js`
+3. Click **Raw** on GitHub and accept your userscript manager's install prompt.
+
+Note: Use either the extension **or** the userscript, not both at the same time (running both will show two badges next to each username).
+
+## What to expect at first
+
+Context accumulates locally over time as you browse Reddit:
+- At the beginning, mutual subreddit counts will be small or zero until you have visited several subreddits you normally read.
+- Brand-new threads briefly show `...` while visible commenters load one by one.
+- To protect Reddit's own infinite scroll from rate limits, the tool does not auto-fetch on fast-scrolling main feeds (cached users still appear immediately, and uncached users load on hover), pauses background fetches while you scroll inside threads, and paces requests gently.
+
+## Extension vs. Userscript
+
+| Feature | Extension (`extension/`) | Userscript (`userscript/`) |
+|---|---|---|
+| Inline age, karma, new-account highlights | Yes | Yes |
+| Mutual subreddits superscript + hover card | Yes | Yes |
+| Clickable `+N more` + hidden-profile sightings | Yes | Yes |
+| Options / Popup GUI | Yes | Edit constants in file |
+| Local cache limit | 50 MB default (5 to 200 MB) | ~500 users (`localStorage`) |
+
+## Building release zips
+
+```bash
+python3 scripts/build.py
+```
+
+Outputs clean Firefox and Chrome `.zip` packages inside `dist/`.
+
+## Privacy and License
+
+- Privacy policy: [PRIVACY.md](PRIVACY.md)
+- License: [MIT](LICENSE)
