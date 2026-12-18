@@ -66,7 +66,14 @@ python3 scripts/build.py
 
 Outputs clean Firefox and Chrome `.zip` packages inside `dist/`.
 
-## Privacy and License
+## Privacy, License, and Support
 
 - Privacy policy: [PRIVACY.md](PRIVACY.md)
 - License: [MIT](LICENSE)
+- Issues and feedback: [open an issue](../../issues) with your browser, version, and what happened.
+
+If you find this useful and want to support future projects, you can contribute through [GitHub Sponsors](https://github.com/sponsors/loud-whisper) or [Ko-fi](https://ko-fi.com/vm1700).
+
+## Credits
+
+Built by loud-whisper using mix of LLMs.
