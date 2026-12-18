@@ -4,6 +4,12 @@ Show Reddit account age, karma, new-account highlights, mutual visited subreddit
 
 Everything runs locally in your browser. There is no external server, no tracking, and no API key required.
 
+## Why I built this
+
+Reddit threads increasingly attract extreme, polarizing comments designed to keep people angry or on edge. Checking every commenter's profile by hand is tedious, so this tool puts basic account context directly beside each username.
+
+Seeing an account's age, karma, and active subreddits at a glance helps you judge whether a radical comment is coming from a regular community member, a fresh throwaway or bot account pushing hate and misinformation, or an older purchased account being used manually for the same purpose. It does not label anyone automatically; it just surfaces public context so you can decide how much weight to give a comment.
+
 You can install it either as a **browser extension** (recommended, includes a settings GUI and a 50 MB local cache) or as a **userscript** (for Greasemonkey, Tampermonkey, or Violentmonkey).
 
 ## What it shows
@@ -35,9 +41,8 @@ You can install it either as a **browser extension** (recommended, includes a se
 Works in **Greasemonkey 4**, **Tampermonkey**, and **Violentmonkey** on desktop Firefox/Chrome (and mobile browsers that support userscript managers).
 
 1. Install Greasemonkey, Tampermonkey, or Violentmonkey.
-2. Open the raw userscript file in this repo:
-   `userscript/reddit-user-context.user.js`
-3. Click **Raw** on GitHub and accept your userscript manager's install prompt.
+2. Click the direct install link: **[Install userscript (raw)](https://github.com/loud-whisper/user-history-display-for-reddit/raw/main/userscript/reddit-user-context.user.js)** and accept your manager's install prompt.
+3. To inspect or copy the code manually instead, open [userscript/reddit-user-context.user.js](userscript/reddit-user-context.user.js).
 
 Note: Use either the extension **or** the userscript, not both at the same time (running both will show two badges next to each username).
 
