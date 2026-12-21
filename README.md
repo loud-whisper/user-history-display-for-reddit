@@ -49,6 +49,7 @@ Note: Use either the extension **or** the userscript, not both at the same time 
 ## What to expect at first
 
 Context accumulates locally over time as you browse Reddit:
+- **Stay signed in to Reddit:** logged-out sessions hit stricter anonymous rate limits and blocks from Reddit, so badges may not load when signed out.
 - At the beginning, mutual subreddit counts will be small or zero until you have visited several subreddits you normally read.
 - Brand-new threads briefly show `...` while visible commenters load one by one.
 - To protect Reddit's own infinite scroll from rate limits, the tool does not auto-fetch on fast-scrolling main feeds (cached users still appear immediately, and uncached users load on hover), pauses background fetches while you scroll inside threads, and paces requests gently.
