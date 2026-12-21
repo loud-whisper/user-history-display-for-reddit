@@ -26,7 +26,7 @@ You can install it either as a **browser extension** (recommended, includes a se
 ## Option 1: Install as a Browser Extension (Recommended)
 
 ### Firefox (Desktop and Android)
-- **Firefox Add-ons (AMO):** *(link will be added once approved on AMO)*
+- **Firefox Add-ons (AMO):** [Install from Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/reddit-user-context/)
 - **Manual / temporary test load:**
   1. Download or clone this repository.
   2. Open `about:debugging#/runtime/this-firefox` in Firefox.
